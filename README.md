@@ -1,11 +1,35 @@
-# Disease-Outbreak-Prediction
-Innovaccer Hackercamp '17 Project for predicting the Disease outbreak in U.S.A for historical data for 1960 - 2011<br>
+# Prediction of Disease Outbreaks
 
-Due to limited rendering  there are some visualization which arent rendered in the Notebook. You can access the notebook with all the visualization [here](http://nbviewer.jupyter.org/github/ab-bh/Disease-Outbreak-Prediction/blob/65ff9f5b7cef33d37621b96b8d101605efa6a297/Disease%20Outbreak%20Prediction.ipynb)<br>
+A machine learning project for predicting disease outbreaks in the U.S.A using historical data from 1960 - 2011.
 
-## Team
+## Overview
 
-[![Harsh Vijay](https://avatars1.githubusercontent.com/u/12688534?v=3&s=144)](https://github.com/iharsh234)  | [![Ajitesh Rai](https://avatars2.githubusercontent.com/u/16607284?v=3&s=144)](https://github.com/ajiteshr7) |  [![Abhishek Bhatt](https://avatars1.githubusercontent.com/u/15605592?v=3&s=144)](https://github.com/ab-bh)
----|---| ---
-[Harsh Vijay ](https://github.com/iharsh234) |[Ajitesh Rai](https://github.com/ajiteshr7) | [Abhishek Bhatt](https://github.com/ab-bh)
+This project analyzes historical disease outbreak data to identify patterns and predict future outbreaks using machine learning techniques.
+
+## Features
+
+- Data analysis and visualization of disease outbreak patterns
+- Time series analysis of historical outbreak data
+- Predictive modeling for disease outbreak forecasting
+
+## Files
+
+- `Disease Outbreak Prediction.ipynb` - Main Jupyter notebook containing data analysis, visualization, and prediction models
+
+## Visualizations
+
+Sample outbreak visualizations from the analysis:
+
+![1970 Outbreak Plot](Plot_1970.png)
+![2011 Outbreak Plot](Plot_2011.png)
+
+## Getting Started
+
+1. Clone the repository
+2. Install required dependencies (pandas, numpy, matplotlib, scikit-learn)
+3. Open the Jupyter notebook and run the cells
+
+## Author
+
+**Harsh** - [GitHub](https://github.com/Harsh-io)
 
